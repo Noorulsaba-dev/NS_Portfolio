@@ -50,6 +50,10 @@ Follow these steps to run the project locally:
 
 The purpose of this project is to practice and demonstrate my HTML and CSS skills while building a professional online presence to showcase my development work.
 
+## 📸 Preview
+
+![Portfolio Website Preview](images/portfolio-preview.png)
+
 ## 👨‍💻 Author
 
 **Noor-ul-saba**

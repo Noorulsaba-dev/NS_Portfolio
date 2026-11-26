@@ -12,6 +12,12 @@ A modern, responsive personal portfolio website built using **HTML5 and CSS3**. 
 - **Responsive Design** – Optimized for desktop, tablet, and mobile devices.
 - **Modern UI** – Clean layout, dark theme, and professional styling.
 
+## 🌐 Live Demo
+
+Check out the live version of my portfolio:
+
+🔗 **[View Live Demo](https://ns-portfolio-five.vercel.app/)**
+
 ## 🛠️ Technologies Used
 
 - HTML5
@@ -40,9 +46,9 @@ Follow these steps to run the project locally:
 
 1. Clone the repository:
 
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
+```bash
+git clone YOUR_REPOSITORY_URL
+```
 
 2. Open `index.html` in your browser.
 
@@ -58,10 +64,9 @@ The purpose of this project is to practice and demonstrate my HTML and CSS skill
 
 **Noor-ul-saba**
 
-- GitHub: [My GitHub Profile](github.com/Noorulsaba-dev)
-- LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/noorulsaba-munawar-webdeveloper)
+- GitHub: [My GitHub Profile](https://github.com/Noorulsaba-dev)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/noorulsaba-munawar-webdeveloper)
 
 ---
 
 ⭐ If you like this project, consider giving it a star!
-UI.
